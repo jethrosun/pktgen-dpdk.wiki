@@ -29,12 +29,13 @@ huge /mnt/huge hugetlbfs defaults 0 0
 $ sudo mkdir /mnt/huge
 $ sudo chmod 777 /mnt/huge
 
-export RTE_SDK="/home/jethros/dev/netbricks/3rdparty/dpdk"
-export RTE_TARGET=x86_64-native-linuxapp-gcc
+$ export RTE_SDK="/home/jethros/dev/netbricks/3rdparty/dpdk"
+$ export RTE_SDK="/home/jethros/dev/others/dpdk-stable-18.11.11"
+$ export RTE_TARGET=x86_64-native-linuxapp-gcc
 
- $ cd $RTE_SDK
+$ cd $RTE_SDK
 $ make install T=x86_64-native-linuxapp-gcc
 
- $ cd <PktgenInstallDir>
+$ cd ~/dev/pktgen-dpdk
 $ make
 ```
