@@ -1,9 +1,8 @@
-pktgen 3.6.6 only works with XXXXX
-
-https://fast.dpdk.org/rel/dpdk-18.11.11.tar.xz
+pktgen 3.6.6 only works with dpdk 18
 
 
 ```bash
+
 $ grep -i huge /boot/config-2.6.35-24-generic
 CONFIG_HUGETLBFS=y
 CONFIG_HUGETLB_PAGE=y
@@ -29,7 +28,9 @@ huge /mnt/huge hugetlbfs defaults 0 0
 $ sudo mkdir /mnt/huge
 $ sudo chmod 777 /mnt/huge
 
-$ export RTE_SDK="/home/jethros/dev/netbricks/3rdparty/dpdk"
+$ cd ~/dev/others/ 
+$ wget https://fast.dpdk.org/rel/dpdk-18.11.11.tar.xz
+
 $ export RTE_SDK="/home/jethros/dev/others/dpdk-stable-18.11.11"
 $ export RTE_TARGET=x86_64-native-linuxapp-gcc
 
