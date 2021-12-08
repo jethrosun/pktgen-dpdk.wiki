@@ -1,3 +1,8 @@
+pktgen 3.6.6 only works with XXXXX
+
+https://fast.dpdk.org/rel/dpdk-18.11.11.tar.xz
+
+
 ```bash
 $ grep -i huge /boot/config-2.6.35-24-generic
 CONFIG_HUGETLBFS=y
