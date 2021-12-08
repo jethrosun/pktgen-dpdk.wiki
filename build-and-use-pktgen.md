@@ -24,7 +24,7 @@ huge /mnt/huge hugetlbfs defaults 0 0
 $ sudo mkdir /mnt/huge
 $ sudo chmod 777 /mnt/huge
 
-export RTE_SDK=<DPDKInstallDir>
+export RTE_SDK="/home/jethros/dev/netbricks/3rdparty/dpdk"
 export RTE_TARGET=x86_64-native-linuxapp-gcc
 
  $ cd $RTE_SDK
